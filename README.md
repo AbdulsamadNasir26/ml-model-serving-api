@@ -46,6 +46,7 @@ Docker container
 ├── main.py
 ├── model.joblib
 ├── requirements.txt
+├── test_model.py
 └── train_model.py
 ```
 
@@ -122,6 +123,11 @@ Example response:
   "prediction_id": 0,
   "prediction": "setosa"
 }
+```
+### Test the saved model directly
+
+```powershell
+python test_model.py
 ```
 
 ## Run with Docker
